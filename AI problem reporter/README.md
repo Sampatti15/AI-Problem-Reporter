@@ -21,7 +21,7 @@ A small web app that turns **informal problem descriptions** into **formal lette
 
 ## Screenshot
 
-<img width="1005" height="514" alt="Screenshot" src="https://github.com/user-attachments/assets/881f1203-9267-4989-a80b-af6dd43ebf34" />
+<img width="1856" height="894" alt="Screenshot 2026-02-26 184844" src="https://github.com/user-attachments/assets/68f4e6df-4159-43d6-be88-c81ece5cee60" />
 
 ## Setup
 
@@ -49,4 +49,5 @@ A small web app that turns **informal problem descriptions** into **formal lette
 - **Frontend:** HTML, CSS, JavaScript (vanilla), [jsPDF](https://github.com/parallax/jsPDF) for PDF
 - **Backend:** Python, Flask
 - **AI:** You can paste your **Gemini API key** directly in the page (optional). If left empty, the app uses a built-in formal template (name + IST date/time + your text).
+
 
